@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="zh-Hans">
+<html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-<title>一日一讲究 · One Custom a Day</title>
+<title>One Custom a Day · 一日一讲究</title>
 <meta name="theme-color" content="#eae5da" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg" />
 <link rel="apple-touch-icon" href="apple-touch-icon.png" />
@@ -32,13 +32,13 @@
     place-items: center;
     padding: 24px calc(20px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left));
     font-family: var(--font);
-    line-height: 1.6;
+    line-height: 1.55;
     color: var(--ink);
     background: var(--paper);
   }
   .card {
     width: 100%;
-    max-width: 420px;
+    max-width: 430px;
     background: var(--surface);
     border: 1px solid var(--line);
     border-radius: var(--radius);
@@ -55,22 +55,26 @@
   h1 {
     margin: 0;
     font-family: var(--font-display);
-    font-size: 1.5rem;
+    font-size: 1.46rem;
     font-weight: 600;
-    letter-spacing: .02em;
-    line-height: 1.25;
+    letter-spacing: .01em;
+    line-height: 1.22;
+  }
+  .zh-title {
+    display: block;
+    margin-top: 3px;
+    font-family: var(--font);
+    font-size: .9rem;
+    font-weight: 500;
+    letter-spacing: .04em;
+    color: var(--ink-soft);
   }
   .sub {
-    margin: 6px 0 0;
+    margin: 9px 0 0;
     font-size: .86rem;
     color: var(--ink-soft);
   }
-  .en {
-    display: block;
-    font-size: .76rem;
-    letter-spacing: .02em;
-    color: var(--ink-faint);
-  }
+  .sub .zh { display: block; margin-top: 2px; font-size: .8rem; color: var(--ink-faint); }
   .actions { margin: 22px 0 0; display: grid; gap: 10px; }
   .action {
     display: grid;
@@ -86,10 +90,11 @@
   .action:hover { border-color: var(--accent); background: var(--accent-soft); }
   .action strong { font-size: .95rem; font-weight: 600; }
   .action span { font-size: .76rem; color: var(--ink-soft); }
+  .action em { font-style: normal; color: var(--ink-faint); }
   .action.is-primary { border-color: var(--accent); }
   .action.is-primary strong { color: var(--accent); }
   .copy {
-    margin-top: 6px;
+    margin-top: 4px;
     justify-self: start;
     font: inherit;
     font-size: .78rem;
@@ -105,12 +110,13 @@
   .copy:hover { color: var(--accent); }
   .note {
     margin: 16px 0 0;
+    padding-left: 10px;
+    border-left: 2px solid var(--line);
     font-size: .72rem;
     line-height: 1.5;
     color: var(--ink-faint);
-    padding-left: 10px;
-    border-left: 2px solid var(--line);
   }
+  .note .zh { display: block; margin-top: 3px; }
   .attr {
     margin: 18px 0 0;
     padding-top: 12px;
@@ -120,6 +126,7 @@
     color: var(--ink-faint);
   }
   .attr p { margin: 0; }
+  .attr .zh { margin-top: 5px; }
 </style>
 </head>
 <body>
@@ -131,49 +138,56 @@
     </svg>
   </div>
 
-  <h1>一日一讲究<span class="en">One Custom a Day</span></h1>
-  <p class="sub">今天是什么日子，有什么讲究。<br />What is being celebrated today, and what the conventions are.</p>
+  <h1>One Custom a Day<span class="zh-title">一日一讲究</span></h1>
+  <p class="sub">
+    What is being celebrated today, and what the conventions are.
+    <span class="zh">今天是什么日子，有什么讲究。</span>
+  </p>
 
   <div class="actions">
     <a class="action is-primary" href="/one-custom-a-day-site/">
-      <strong>打开网页版 →</strong>
-      <span>Open the web app · no install, works offline after the first visit</span>
+      <strong>Open the web app →</strong>
+      <span>直接打开网页版 · <em>no install, works offline after the first visit</em></span>
     </a>
     <a class="action" href="/app.apk" download>
-      <strong>下载安卓安装包 ⤓</strong>
-      <span>Download the Android app (APK, 1 MB) · allow “install unknown apps”</span>
+      <strong>Download the Android app ⤓</strong>
+      <span>下载安装包（APK, 1 MB）· <em>allow “install unknown apps” when asked</em></span>
     </a>
-    <button type="button" class="copy" id="copyBtn">复制网页链接 / Copy the link</button>
+    <button type="button" class="copy" id="copyBtn">Copy the web link / 复制链接</button>
   </div>
 
   <p class="note">
-    网页版可以直接「添加到主屏幕」，和安装包功能一样。<br />
-    The web version can be added to the home screen; it does everything the APK does.
+    The web version can be added to the home screen and does everything the APK does.
+    <span class="zh">网页版可以「添加到主屏幕」，功能和安装包一样。</span>
   </p>
 
   <div class="attr">
-    <p>2026 AI Vibe Coding 大赛<br />主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部</p>
-    <p style="margin-top:6px">2026 AI Vibe Coding Competition · Presented by the Division of Intercultural Communication, School of Humanities and Social Science, The Chinese University of Hong Kong, Shenzhen</p>
+    <p>2026 AI Vibe Coding Competition<br />Presented by the Division of Intercultural Communication<br />School of Humanities and Social Science<br />The Chinese University of Hong Kong, Shenzhen</p>
+    <p class="zh">2026 AI Vibe Coding 大赛<br />主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部</p>
   </div>
 </main>
+
 <script>
   var LINK = 'https://lanry702.github.io/one-custom-a-day-site/';
   var btn = document.getElementById('copyBtn');
+  var IDLE = 'Copy the web link / 复制链接';
   btn.addEventListener('click', function () {
     var done = function (ok) {
-      btn.textContent = ok ? '已复制 / Copied ✓' : LINK;
-      setTimeout(function () { btn.textContent = '复制网页链接 / Copy the link'; }, 2200);
+      btn.textContent = ok ? 'Copied ✓ / 已复制' : LINK;
+      setTimeout(function () { btn.textContent = IDLE; }, 2200);
     };
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(LINK).then(function () { done(true); }, function () { done(false); });
-    } else {
-      var t = document.createElement('textarea');
-      t.value = LINK;
-      document.body.appendChild(t);
-      t.select();
-      try { done(document.execCommand('copy')); } catch (e) { done(false); }
-      document.body.removeChild(t);
+      return;
     }
+    var t = document.createElement('textarea');
+    t.value = LINK;
+    document.body.appendChild(t);
+    t.select();
+    var ok = false;
+    try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+    document.body.removeChild(t);
+    done(ok);
   });
 </script>
 </body>

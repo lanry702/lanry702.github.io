@@ -1,15 +1,180 @@
 <!DOCTYPE html>
-<meta charset="utf-8">
-<title>一日一讲究 / One Custom a Day</title>
-<link rel="canonical" href="https://lanry702.github.io/one-custom-a-day-site/">
-<meta http-equiv="refresh" content="0; url=/one-custom-a-day-site/">
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>一日一讲究 · One Custom a Day</title>
+<meta name="theme-color" content="#eae5da" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="apple-touch-icon" href="apple-touch-icon.png" />
 <style>
-  html,body{height:100%;margin:0}
-  body{display:grid;place-content:center;text-align:center;gap:10px;
-       font-family:-apple-system,"Segoe UI","PingFang SC",sans-serif;
-       background:#eae5da;color:#3b3229}
-  a{color:#843900}
-  p{margin:0;font-size:.9rem;color:#7a6e60}
+  :root {
+    --paper: #eae5da;
+    --surface: #f6f2e9;
+    --ink: #2b2118;
+    --ink-soft: #6d6154;
+    --ink-faint: #9a8e7e;
+    --line: #d8d0c1;
+    --accent: #843900;
+    --accent-soft: #f0e3d6;
+    --accent-2: #4a6152;
+    --radius: 3px;
+    --radius-sm: 2px;
+    --font: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+    --font-display: Georgia, "Songti SC", "Source Han Serif SC", "Noto Serif SC", serif;
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    display: grid;
+    place-items: center;
+    padding: 24px calc(20px + env(safe-area-inset-right)) calc(24px + env(safe-area-inset-bottom)) calc(20px + env(safe-area-inset-left));
+    font-family: var(--font);
+    line-height: 1.6;
+    color: var(--ink);
+    background: var(--paper);
+  }
+  .card {
+    width: 100%;
+    max-width: 420px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 26px 22px 20px;
+  }
+  .mark {
+    width: 56px; height: 56px;
+    display: grid; place-items: center;
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    margin-bottom: 14px;
+  }
+  h1 {
+    margin: 0;
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    font-weight: 600;
+    letter-spacing: .02em;
+    line-height: 1.25;
+  }
+  .sub {
+    margin: 6px 0 0;
+    font-size: .86rem;
+    color: var(--ink-soft);
+  }
+  .en {
+    display: block;
+    font-size: .76rem;
+    letter-spacing: .02em;
+    color: var(--ink-faint);
+  }
+  .actions { margin: 22px 0 0; display: grid; gap: 10px; }
+  .action {
+    display: grid;
+    gap: 2px;
+    padding: 13px 15px;
+    text-decoration: none;
+    color: var(--ink);
+    background: var(--paper);
+    border: 1px solid var(--line);
+    border-radius: var(--radius-sm);
+    transition: border-color .15s ease, background .15s ease;
+  }
+  .action:hover { border-color: var(--accent); background: var(--accent-soft); }
+  .action strong { font-size: .95rem; font-weight: 600; }
+  .action span { font-size: .76rem; color: var(--ink-soft); }
+  .action.is-primary { border-color: var(--accent); }
+  .action.is-primary strong { color: var(--accent); }
+  .copy {
+    margin-top: 6px;
+    justify-self: start;
+    font: inherit;
+    font-size: .78rem;
+    font-weight: 600;
+    color: var(--ink-soft);
+    background: none;
+    border: 0;
+    padding: 4px 0;
+    cursor: pointer;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+  }
+  .copy:hover { color: var(--accent); }
+  .note {
+    margin: 16px 0 0;
+    font-size: .72rem;
+    line-height: 1.5;
+    color: var(--ink-faint);
+    padding-left: 10px;
+    border-left: 2px solid var(--line);
+  }
+  .attr {
+    margin: 18px 0 0;
+    padding-top: 12px;
+    border-top: 1px solid var(--line);
+    font-size: .68rem;
+    line-height: 1.5;
+    color: var(--ink-faint);
+  }
+  .attr p { margin: 0; }
 </style>
-<p>一日一讲究 · One Custom a Day</p>
-<p><a href="/one-custom-a-day-site/">继续 / Continue →</a></p>
+</head>
+<body>
+<main class="card">
+  <div class="mark" aria-hidden="true">
+    <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="#843900" stroke-width="1.9" stroke-linecap="round">
+      <path d="M4.6 17.6h14.8" /><path d="M7.5 17.6a4.5 4.5 0 019 0" />
+      <path d="M12 5.4v2.3" /><path d="M6.6 8.1l1.6 1.6" /><path d="M17.4 8.1l-1.6 1.6" />
+    </svg>
+  </div>
+
+  <h1>一日一讲究<span class="en">One Custom a Day</span></h1>
+  <p class="sub">今天是什么日子，有什么讲究。<br />What is being celebrated today, and what the conventions are.</p>
+
+  <div class="actions">
+    <a class="action is-primary" href="/one-custom-a-day-site/">
+      <strong>打开网页版 →</strong>
+      <span>Open the web app · no install, works offline after the first visit</span>
+    </a>
+    <a class="action" href="/app.apk" download>
+      <strong>下载安卓安装包 ⤓</strong>
+      <span>Download the Android app (APK, 1 MB) · allow “install unknown apps”</span>
+    </a>
+    <button type="button" class="copy" id="copyBtn">复制网页链接 / Copy the link</button>
+  </div>
+
+  <p class="note">
+    网页版可以直接「添加到主屏幕」，和安装包功能一样。<br />
+    The web version can be added to the home screen; it does everything the APK does.
+  </p>
+
+  <div class="attr">
+    <p>2026 AI Vibe Coding 大赛<br />主办单位｜香港中文大学（深圳）人文社科学院跨文化交流学科部</p>
+    <p style="margin-top:6px">2026 AI Vibe Coding Competition · Presented by the Division of Intercultural Communication, School of Humanities and Social Science, The Chinese University of Hong Kong, Shenzhen</p>
+  </div>
+</main>
+<script>
+  var LINK = 'https://lanry702.github.io/one-custom-a-day-site/';
+  var btn = document.getElementById('copyBtn');
+  btn.addEventListener('click', function () {
+    var done = function (ok) {
+      btn.textContent = ok ? '已复制 / Copied ✓' : LINK;
+      setTimeout(function () { btn.textContent = '复制网页链接 / Copy the link'; }, 2200);
+    };
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(LINK).then(function () { done(true); }, function () { done(false); });
+    } else {
+      var t = document.createElement('textarea');
+      t.value = LINK;
+      document.body.appendChild(t);
+      t.select();
+      try { done(document.execCommand('copy')); } catch (e) { done(false); }
+      document.body.removeChild(t);
+    }
+  });
+</script>
+</body>
+</html>
